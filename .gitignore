@@ -1,0 +1,9 @@
+.idea/
+.venv/
+*.xml
+__pycache__/
+.env
+.env.*.local
+.graphml
+data/processed/
+/data/processed/lagos_drive.graphml

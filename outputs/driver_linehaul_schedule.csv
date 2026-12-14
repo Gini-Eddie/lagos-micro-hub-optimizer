@@ -1,0 +1,5 @@
+hub_id,assigned_driver,apapa_to_hub_km,drive_time_min,total_turnaround_min
+HUB_1,R001,17.36,37.2,52.2
+HUB_2,R002,30.68,65.8,80.8
+HUB_3,R003,9.06,19.4,34.4
+HUB_4,R004,8.14,17.4,32.4
