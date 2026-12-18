@@ -1,5 +1,5 @@
-hub_id,assigned_orders,total_load_kg,capacity_kg,utilization_pct,avg_customer_dist_km
-HUB_1,27,299.3,300.0,99.8,4.59
-HUB_2,18,173.3,375.0,46.2,2.37
-HUB_3,25,142.2,225.0,63.2,4.95
-HUB_4,80,540.9,750.0,72.1,5.15
+hub_id,orders,load_kg,max_90_kg,cap_kg,util_pct,avg_road_km
+HUB_1,31,314.9,315.0,350.0,90.0,6.43
+HUB_2,49,255.9,427.5,475.0,53.9,20.74
+HUB_3,21,135.0,135.0,150.0,90.0,6.4
+HUB_4,49,449.9,450.0,500.0,90.0,4.21

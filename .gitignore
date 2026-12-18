@@ -7,3 +7,7 @@ __pycache__/
 .graphml
 data/processed/
 /data/processed/lagos_drive.graphml
+*.qgz
+*.gpkg
+*.qmd
+*.graphml
